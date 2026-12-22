@@ -4,6 +4,29 @@
 @media(min-width:681px) and (max-width:840px){.sidebar{width:72px;padding-inline:10px}.brand{margin:0 5px 40px}.brand>span:last-child,.nav-label,.nav-link:not(.active){font-size:0}.brand small,.side-bottom div:not(.user-dot),.online-dot{display:none}.nav-link{justify-content:center;padding:12px}.nav-icon{font-size:19px}.side-bottom{justify-content:center}.main{margin-left:72px}}
 .settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.settings-grid label{font-size:11px;color:var(--muted);font-weight:700;display:grid;gap:6px}.settings-form .form-actions{margin-top:18px}.route-stop{display:flex;align-items:center;gap:13px;padding:14px 4px;border-bottom:1px solid var(--line)}.route-stop:last-child{border-bottom:0}.route-number{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);font-weight:800;color:var(--green);flex:none}.route-body{flex:1;min-width:0}.route-body b,.route-body small{display:block}.route-body b{font-size:13px;margin:4px 0}.route-body small,.route-body>small:first-child{font-size:10px;color:var(--muted)}.route-stop.done .route-number{background:#dcefdc}.route-stop.done .route-body b{text-decoration:line-through;color:var(--muted)}.route-note{font-size:11px;line-height:1.6;color:var(--muted);padding:0 4px}.map-link{display:grid;place-items:center;text-decoration:none;font-size:19px}
 @media(max-width:680px){.settings-grid{grid-template-columns:1fr}.route-stop{gap:8px}.route-stop .icon-btn{width:35px;height:38px;flex:none}}
+/* Visual refinement: Cobalt Blue anchors navigation and actions; Cream stays
+   on the canvas and cards; Acid Lime marks the primary action and live state. */
+:root{--cream:#fff4df;--green:#0047ab;--lime:#c7f000;--ink:#153c77;--muted:#63758d;--line:#d9e1ed;--white:#fffdf8;--shadow:0 12px 30px #123f7d12}
+body{background:var(--cream)}
+.sidebar{background:linear-gradient(165deg,#0047ab 0%,#073b83 100%)}
+.nav-link{transition:background .18s ease,color .18s ease,transform .18s ease}
+.nav-link:hover{transform:translateX(2px)}
+.nav-link.active{background:#ffffff20;box-shadow:inset 3px 0 var(--lime)}
+.main{background:var(--cream)}
+.topbar h1,.content-heading h2{color:#073b83}
+.metric,.panel,.record-list{background:var(--white);box-shadow:var(--shadow)}
+.metric{transition:transform .18s ease,box-shadow .18s ease}
+.metric:hover{transform:translateY(-2px);box-shadow:0 15px 32px #123f7d1a}
+.metric-value{color:#0047ab}
+.btn-primary,.fab{box-shadow:0 5px 15px #a5c90035;transition:transform .16s ease,filter .16s ease,box-shadow .16s ease}
+.btn-primary:hover,.fab:hover{transform:translateY(-2px);filter:saturate(1.08);box-shadow:0 8px 20px #a5c9004d}
+.btn-dark{background:#0047ab}
+.field:focus,select:focus,textarea:focus{border-color:#0047ab;box-shadow:0 0 0 3px #0047ab20}
+.tag.high{background:#e7f29a;color:#314800}
+.sync-pill{background:var(--white)}
+.bottom-nav{background:#0047ab;box-shadow:0 -5px 20px #123f7d18}
+button,a,select{touch-action:manipulation}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 .heatmap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.heat-cell{appearance:none;border:1px solid #d9dfeb;border-radius:13px;padding:12px;text-align:left;min-height:112px;cursor:pointer;color:#0047ab;background:color-mix(in srgb,#c7f000 calc(var(--heat)*55%),#fffdf6);transition:transform .15s,box-shadow .15s}.heat-cell:hover,.heat-cell:focus-visible{transform:translateY(-2px);box-shadow:0 7px 18px #0047ab20;outline:2px solid #0047ab;outline-offset:2px}.heat-index,.heat-name,.heat-caption{display:block}.heat-index{font-size:9px;color:#65758b}.heat-name{font-size:12px;font-weight:700;margin:6px 0}.heat-cell strong{font:800 23px Manrope}.heat-caption{font-size:9px;color:#65758b}.heat-caliente{background:color-mix(in srgb,#ef987c calc(var(--heat)*65%),#fffdf6)}.heat-frio{background:color-mix(in srgb,#8bc7df calc(var(--heat)*65%),#fffdf6)}.heat-ganado{background:color-mix(in srgb,#79be80 calc(var(--heat)*65%),#fffdf6)}.heat-perdido{background:color-mix(in srgb,#d99088 calc(var(--heat)*65%),#fffdf6)}.heat-congelado{background:color-mix(in srgb,#a9a4cd calc(var(--heat)*65%),#fffdf6)}.heat-pendiente{background:color-mix(in srgb,#c7f000 calc(var(--heat)*55%),#fffdf6)}
 @media(max-width:900px){.heatmap{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:480px){.heatmap{gap:7px}.heat-cell{padding:9px;min-height:100px}.heat-name{font-size:11px}}
 
